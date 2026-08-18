@@ -1,0 +1,30 @@
+{
+  "asset_token": "a demo reward chest",
+  "themes": [
+    "fire and ember treatment",
+    "ice and crystal treatment",
+    "cosmic nebula treatment",
+    "jungle and vine treatment"
+  ],
+  "treatments": [
+    {
+      "name": "standard",
+      "description": "clean materials and restrained lighting"
+    },
+    {
+      "name": "premium",
+      "description": "ornate trim and a controlled glow"
+    },
+    {
+      "name": "showcase",
+      "description": "high-detail finish and dramatic rim lighting"
+    }
+  ],
+  "states": [
+    "closed",
+    "slightly open",
+    "fully open"
+  ],
+  "framing": "centered three-quarter view on a plain studio background",
+  "negative_prompt": "blurry, text, watermark, duplicate object, malformed hinges, cropped object"
+}
